@@ -69,8 +69,7 @@ pip install -e .
 Requirements: Python 3.8+, CUDA-capable GPU recommended (8 GB+ VRAM).
 
 ## Data Preparation
-
-Place each source (domain) under `data/`, e.g.:
+Data sets are publicly available. Please refer to the documentation in our paper. Place each source (domain) under `data/`, e.g.:
 
 ```
 data/
