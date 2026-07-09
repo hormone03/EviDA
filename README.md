@@ -183,20 +183,3 @@ Returns the prediction, class probabilities, and an evidential uncertainty score
 python scripts/create_french_dataset.py --data_dir data \
     --sources twitter fakeddit --device cuda
 ```
-
-## References
-
-- Sensoy et al., *Evidential Deep Learning to Quantify Classification Uncertainty*, NeurIPS 2018
-- Ganin et al., *Domain-Adversarial Training of Neural Networks* (DANN), JMLR 2016
-- Chang et al., *Domain-Specific Batch Normalization for Unsupervised Domain Adaptation*, CVPR 2019
-
-## Citation
-
-```bibtex
-@misc{evida2026,
-  title  = {EviDA: Uncertainty-Weighted Domain Adversarial Training for Multimodal Fake News Detection},
-  author = {},
-  year   = {2026},
-  url    = {https://github.com/hormone03/EviDA}
-}
-```
